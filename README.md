@@ -73,7 +73,7 @@ All official Windows EXE installers are published on the [Advanced Download Mana
 
 ## About
 
-**Advanced Download Manager (DAM)** is developed by **Nahid** as a free, fast, and user-friendly **Download Manager for PC (Windows)**.
+**Advanced Download Manager (DAM)** is developed by **Md Nurul Islam** as a free, fast, and user-friendly **Download Manager for PC (Windows)**.
 
 - **Releases & Downloads:** [https://github.com/nahid-Ahmed3/Advanced-Download-Manager/releases](https://github.com/nahid-Ahmed3/Advanced-Download-Manager/releases)
 - **Bug Reports & Feedback:** [https://github.com/nahid-Ahmed3/Advanced-Download-Manager/issues](https://github.com/nahid-Ahmed3/Advanced-Download-Manager/issues)
