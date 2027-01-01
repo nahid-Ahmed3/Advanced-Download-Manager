@@ -13,7 +13,7 @@
 Download the official **Advanced Download Manager for Windows** installer directly from GitHub Releases:
 
 - **GitHub Releases Page:** [Download Advanced Download Manager (Latest Release)](https://github.com/nahid-Ahmed3/Advanced-Download-Manager/releases/latest)
-- **Direct Windows Installer (v5.2.2, 64-bit):** [DAM_Setup_v5.2.2.exe](https://github.com/nahid-Ahmed3/Advanced-Download-Manager/releases/download/v5.2.2/DAM_Setup_v5.2.2.exe)
+- **Direct Windows Installer (v5.2.3, 64-bit):** [DAM_Setup_v5.2.3.exe](https://github.com/nahid-Ahmed3/Advanced-Download-Manager/releases/download/v5.2.3/DAM_Setup_v5.2.3.exe)
 
 ---
 
@@ -33,7 +33,8 @@ Whether you are downloading large files, saving online videos and playlists, or 
 - **Smart Duplicate Detection:** Warns you before downloading a file or playlist video that already exists.
 - **Archive Preview:** Inspect contents of supported compressed archives before extracting.
 - **Site Grabber & Clipboard Monitor:** Automatically detect copied download links and grab media or files from web pages.
-- **Clean, Customizable Interface:** Includes Light and Dark themes, customizable toolbar styles, category organization, and live progress in the Windows system tray.
+- **Seamless Automatic Updates:** Downloads new updates quietly in the top bar without interrupting active downloads or playlists, then installs and reopens automatically once all downloads finish.
+- **Clean, Customizable Interface:** Includes polished Light and Dark modes, modern scrollbars, customizable toolbar styles, quick `Shift + Delete` file removal, category organization, and live progress in the Windows system tray.
 
 ---
 
@@ -50,8 +51,8 @@ Whether you are downloading large files, saving online videos and playlists, or 
 ## How to Install Advanced Download Manager on Windows
 
 1. Open the [GitHub Releases page](https://github.com/nahid-Ahmed3/Advanced-Download-Manager/releases/latest).
-2. Under **Assets**, click **`DAM_Setup_v5.2.2.exe`** to download the Windows installer.
-3. Run `DAM_Setup_v5.2.2.exe` and follow the guided setup steps.
+2. Under **Assets**, click **`DAM_Setup_v5.2.3.exe`** to download the Windows installer.
+3. Run `DAM_Setup_v5.2.3.exe` and follow the guided setup steps.
 4. Launch **Advanced Download Manager** from your Desktop shortcut or Windows Start Menu.
 
 ---
