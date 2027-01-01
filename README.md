@@ -13,7 +13,7 @@
 Download the official **Advanced Download Manager for Windows** installer directly from GitHub Releases:
 
 - **GitHub Releases Page:** [Download Advanced Download Manager (Latest Release)](https://github.com/nahid-Ahmed3/Advanced-Download-Manager/releases/latest)
-- **Direct Windows Installer (v5.2.3, 64-bit):** [DAM_Setup_v5.2.3.exe](https://github.com/nahid-Ahmed3/Advanced-Download-Manager/releases/download/v5.2.3/DAM_Setup_v5.2.3.exe)
+- **Direct Windows Installer (v5.2.4, 64-bit):** [DAM_Setup_v5.2.4.exe](https://github.com/nahid-Ahmed3/Advanced-Download-Manager/releases/download/v5.2.4/DAM_Setup_v5.2.4.exe)
 
 ---
 
@@ -51,8 +51,8 @@ Whether you are downloading large files, saving online videos and playlists, or 
 ## How to Install Advanced Download Manager on Windows
 
 1. Open the [GitHub Releases page](https://github.com/nahid-Ahmed3/Advanced-Download-Manager/releases/latest).
-2. Under **Assets**, click **`DAM_Setup_v5.2.3.exe`** to download the Windows installer.
-3. Run `DAM_Setup_v5.2.3.exe` and follow the guided setup steps.
+2. Under **Assets**, click **`DAM_Setup_v5.2.4.exe`** to download the Windows installer.
+3. Run `DAM_Setup_v5.2.4.exe` and follow the guided setup steps.
 4. Launch **Advanced Download Manager** from your Desktop shortcut or Windows Start Menu.
 
 ---
